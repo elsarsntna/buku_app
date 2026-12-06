@@ -1,4 +1,4 @@
 <?php
 session_start();
 session_destroy();
-header('Location: /buku-app');
+header('Location: /buku_app');
